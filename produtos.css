@@ -1,0 +1,177 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #eeeeee;
+    color: #222222;
+    font-family: Arial, sans-serif;
+}
+
+.nome-pagina {
+    margin: 5px 25px;
+    color: #999999;
+    font-size: 13px;
+}
+
+.promocao {
+    margin: 0;
+    padding: 7px;
+    background-color: #ff813e;
+    text-align: center;
+    font-size: 13px;
+}
+
+header {
+    margin: 0;
+    padding: 15px 25px;
+    background-color: #d9d9d9;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 20px;
+}
+
+.bola {
+    display: inline-block;
+    width: 28px;
+    height: 28px;
+    background-color: #ff681b;
+    border-radius: 50%;
+}
+
+nav a {
+    margin-left: 25px;
+    color: #222222;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #ff681b;
+}
+
+main {
+    margin: 0;
+    flex: 1;
+    padding: 20px 25px;
+    background-color: white;
+    display: flex;
+    gap: 30px;
+}
+
+aside {
+    width: 160px;
+    flex-shrink: 0;
+    font-size: 13px;
+}
+
+aside h2 {
+    font-size: 16px;
+    font-weight: normal;
+}
+
+aside p {
+    margin: 8px 0;
+}
+
+.produtos {
+    flex: 1;
+}
+
+.produtos h1 {
+    font-size: 22px;
+    font-weight: normal;
+}
+
+.lista-produtos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.produto {
+    width: 145px;
+    padding: 10px;
+    background-color: #ff813e;
+    border-radius: 12px;
+}
+
+.desenho {
+    height: 85px;
+    background-color: #eeeeee;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.produto h3 {
+    margin: 8px 0 5px;
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.produto p {
+    margin: 5px 0;
+    font-size: 12px;
+}
+
+.produto span {
+    font-size: 13px;
+}
+
+footer {
+    margin: 0;
+    padding: 15px 25px;
+    background-color: #15161b;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+footer a, footer p {
+    display: block;
+    margin: 5px 0;
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+@media (max-width: 700px) {
+    header {
+        display: block;
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 12px 7px 0;
+    }
+
+    main {
+        display: block;
+    }
+
+    aside {
+        width: 100%;
+        margin-bottom: 25px;
+    }
+
+    .produto {
+        width: 40%;
+    }
+
+    footer {
+        gap: 20px;
+    }
+}
